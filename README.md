@@ -10,6 +10,18 @@ Prompt para Pantalla 3
 Desarrolla una pantalla de reproductor de video en Flutter con orientación a pantalla completa y fondo negro donde el elemento central sea un icono de reproducción circular de gran tamaño en color rojo que simbolice el estado de carga o pausa del contenido. Debajo del icono central se debe implementar una barra de progreso funcional mediante un LinearProgressIndicator en color rojo con marcas de tiempo actuales y restantes a los costados junto a una fila de controles multimedia que incluya iconos para retroceder diez segundos pausar y adelantar diez segundos asegurando que el título de la película The Batman aparezca de forma sutil en la parte superior y un botón para cerrar el reproductor y volver al menú principal.
 ## Getting Started
 
+<img width="1920" height="882" alt="image" src="https://github.com/user-attachments/assets/44b5dd00-fe2e-4b89-af41-08bcebf77d6f" />
+<img width="1912" height="899" alt="image" src="https://github.com/user-attachments/assets/fc4a9722-eaed-4ec1-8249-a8d882729a7e" />
+<img width="1917" height="898" alt="image" src="https://github.com/user-attachments/assets/b9cc927e-af17-4ae6-9e5d-16117007f96f" />
+<img width="361" height="592" alt="image" src="https://github.com/user-attachments/assets/917bebb5-9801-4df6-9574-8e788e80c0e7" />
+<img width="347" height="597" alt="image" src="https://github.com/user-attachments/assets/009f74a1-aada-4f47-88ea-448a436285f0" />
+<img width="342" height="601" alt="image" src="https://github.com/user-attachments/assets/5d59a48c-4940-4b9c-9736-40522d313b2b" />
+
+
+
+
+
+
 This project is a starting point for a Flutter application.
 
 A few resources to get you started if this is your first Flutter project:
